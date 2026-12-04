@@ -91,10 +91,7 @@
         "Pix/Views/Index/TestA/PixIndexPage.xaml",
         "Transfers/Views/Index/TestA/TransferIndexPage.xaml",
         "Transfers/Views/Detail/TestA/TransferDetailPage.xaml",
-        "CustomerAccount/Views/Index/TestA/CustomerAccountIndexPage.xaml",
-        "Payment/Views/Index/TestA/PaymentIndexPage.xaml",
-        "Installment/Views/Index/TestA/InstallmentIndexPage.xaml",
-        "Subscription/Views/Index/TestA/SubscriptionIndexPage.xaml"
+        "Payment/Views/Index/TestA/PaymentIndexPage.xaml"
       ]
     },
     {
@@ -110,10 +107,10 @@
     {"label": "Cartão Mastercard: solicitação em teste A/B (informado pela Produto)", "paths": ["AsaasCard/Views/Request/Mastercard/AsaasCardMastercardRequestPage.xaml", "AsaasCard/Views/Request/HolderInfo/Mastercard/AsaasCardMastercardRequestHolderInfoPage.xaml", "AsaasCard/Views/Request/Mastercard/Confirmation/AsaasCardMastercardRequestConfirmationPage.xaml"], "note": "Em teste A/B; a Produto pediu para considerar como migrado (2026-11-18). No código do release o XAML ainda não é Atlas."},
     {"label": "Pix Hub", "paths": ["Pix/Views/Index/TestB/PixIndexPage.xaml"]},
     {"label": "Transferência: listagem e detalhes", "paths": ["Transfers/Views/Index/TestB", "Transfers/Views/Detail/TestB"]},
-    {"label": "Listagem de clientes (geral)", "paths": ["CustomerAccount/Views/Index/TestB"]},
+    {"label": "Listagem de clientes (geral)", "paths": ["CustomerAccount/Views/Index"]},
     {"label": "Listagem de cobranças (geral e avulsa)", "paths": ["Payment/Views/Index/TestB"]},
-    {"label": "Listagem de cobranças: parcelamento", "paths": ["Installment/Views/Index/TestB"]},
-    {"label": "Listagem de cobranças: assinatura", "paths": ["Subscription/Views/Index/TestB"]},
+    {"label": "Listagem de cobranças: parcelamento", "paths": ["Installment/Views/Index"]},
+    {"label": "Listagem de cobranças: assinatura", "paths": ["Subscription/Views/Index"]},
     {"label": "Antecipação (jornada unificada, exceto o detalhe)", "paths": ["Anticipation/Views/Index/TestB", "Anticipation/Views/MethodSelection", "Anticipation/Views/Request/ChargeSelection", "Anticipation/Views/Request/DocumentList", "Anticipation/Views/Request/ValueInput", "Anticipation/Views/Settings"]},
     {"label": "Detalhe da antecipação", "paths": ["Anticipation/Views/Detail"]},
     {"label": "Onboarding externo: nova jornada Atlas (TestB)", "paths": ["ExternalOnboarding/Views/TestB"],
