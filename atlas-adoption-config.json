@@ -45,7 +45,7 @@
       "rest_label": "Demais telas Pix",
       "groups": {
         "Fase 2 — Transferência": [
-          "Transfers/Views/Selection/TransferTypeSelectionPage.xaml",
+          "Transfers/Views/Selection/TestA/TransferTypeSelectionPage.xaml",
           "Pix/Views/Transfers/Request",
           "Pix/Views/QrCode/Pay",
           "Pix/Views/CheckoutConfirmation",
