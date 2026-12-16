@@ -77,10 +77,9 @@
       ]
     },
     {
-      "group": "Antecipação: lista de parcelas e antecipação automática (fora do escopo migrado, decisão da Produto)",
-      "reason": "Decisão do PM: Antecipação migrada \"tudo exceto o detalhe\" (AnticipationDetailPage segue contada como pendente). Atenção: estas 4 telas continuam em Material e ainda são alcançáveis por entradas independentes da flag (banners de cobrança, PromotionalArea, AccountFees, detalhe).",
+      "group": "Antecipação: antecipação automática (fora do escopo migrado, decisão da Produto)",
+      "reason": "Decisão do PM: a antecipação automática fica fora da migração. Atenção: estas telas continuam em Material e ainda são alcançáveis por entradas independentes da flag (banners de cobrança, PromotionalArea, AccountFees).",
       "paths": [
-        "Anticipation/Views/Request/Installment/List/AnticipationInstallmentListPage.xaml",
         "Anticipation/Views/Automatic"
       ]
     },
@@ -111,7 +110,7 @@
     {"label": "Listagem de cobranças (geral e avulsa)", "paths": ["Payment/Views/Index/TestB"]},
     {"label": "Listagem de cobranças: parcelamento", "paths": ["Installment/Views/Index"]},
     {"label": "Listagem de cobranças: assinatura", "paths": ["Subscription/Views/Index"]},
-    {"label": "Antecipação (jornada unificada, exceto o detalhe)", "paths": ["Anticipation/Views/Index/TestB", "Anticipation/Views/MethodSelection", "Anticipation/Views/Request/ChargeSelection", "Anticipation/Views/Request/DocumentList", "Anticipation/Views/Request/ValueInput", "Anticipation/Views/Settings"]},
+    {"label": "Antecipação (jornada unificada)", "paths": ["Anticipation/Views/Index/TestB", "Anticipation/Views/MethodSelection", "Anticipation/Views/Request/ChargeSelection", "Anticipation/Views/Request/DocumentList", "Anticipation/Views/Request/ValueInput", "Anticipation/Views/Settings"]},
     {"label": "Detalhe da antecipação", "paths": ["Anticipation/Views/Detail"]},
     {"label": "Onboarding externo: nova jornada Atlas (TestB)", "paths": ["ExternalOnboarding/Views/TestB"],
      "note": "A/B \"Onboarding externo em Atlas APP\": conta como migrado no código, não como entregue para 100% dos usuários. A versão antiga (TestA) está fora da conta."},
