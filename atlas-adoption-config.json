@@ -46,6 +46,7 @@
       "groups": {
         "Fase 2 — Transferência": [
           "Transfers/Views/Selection/TestA/TransferTypeSelectionPage.xaml",
+          "Transfers/Views/Selection/TestB/TransferTypeSelectionPage.xaml",
           "Pix/Views/Transfers/Request",
           "Pix/Views/QrCode/Pay",
           "Pix/Views/CheckoutConfirmation",
