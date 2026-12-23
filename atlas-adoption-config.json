@@ -6,7 +6,7 @@
 
   "chart_projection_default": true,
   "history_aliases": {"Cartão virtual": "Cartão Mastercard"},
-  "history_method": "Critério atual (versões antigas e telas legadas do Cartão a excluir fora da contagem, escopo Q4)",
+  "history_method": "Critério atual (versões antigas dos testes A/B fora da contagem; tela antiga do Cartão conta como migrada, escopo Q4)",
   "history_url": "https://felipebaltazarasaas.github.io/atlas-report/atlas-adoption-history.json",
 
   "priority_flows": ["Onboarding externo", "Link de pagamento", "Cartão Mastercard"],
@@ -85,13 +85,14 @@
       ]
     },
     {
-      "group": "Pix Hub, Transferências, Clientes e listagens de cobrança: versão antiga (TestA), substituída pela migrada (TestB)",
+      "group": "Pix Hub, Receber Pix e Transferências: versão antiga (TestA), substituída pela migrada (TestB)",
       "reason": "Pares TestA (antigo) / TestB (Atlas) já migrados no release e ainda não em produção. A tela migrada (TestB) ESTÁ contada; só a versão antiga sai da conta, porque some com o rollout.",
       "paths": [
         "Pix/Views/Index/TestA/PixIndexPage.xaml",
         "Transfers/Views/Index/TestA/TransferIndexPage.xaml",
         "Transfers/Views/Detail/TestA/TransferDetailPage.xaml",
-        "Payment/Views/Index/TestA/PaymentIndexPage.xaml"
+        "Pix/Views/QrCode/Request/TestA/PixStaticQrCodeRequestPage.xaml",
+        "Pix/Views/QrCode/Visualization/TestA/PixQrCodeVisualizationPage.xaml"
       ]
     },
     {
@@ -106,9 +107,10 @@
   "considered_migrated": [
     {"label": "Cartão Mastercard: solicitação em teste A/B (informado pela Produto)", "paths": ["AsaasCard/Views/Request/Mastercard/AsaasCardMastercardRequestPage.xaml", "AsaasCard/Views/Request/HolderInfo/Mastercard/AsaasCardMastercardRequestHolderInfoPage.xaml", "AsaasCard/Views/Request/Mastercard/Confirmation/AsaasCardMastercardRequestConfirmationPage.xaml"], "note": "Em teste A/B; a Produto pediu para considerar como migrado (2026-11-18). No código do release o XAML ainda não é Atlas."},
     {"label": "Pix Hub", "paths": ["Pix/Views/Index/TestB/PixIndexPage.xaml"]},
+    {"label": "Receber Pix: solicitação e visualização do QR Code", "paths": ["Pix/Views/QrCode/Request/TestB", "Pix/Views/QrCode/Visualization/TestB"]},
     {"label": "Transferência: listagem e detalhes", "paths": ["Transfers/Views/Index/TestB", "Transfers/Views/Detail/TestB"]},
     {"label": "Listagem de clientes (geral)", "paths": ["CustomerAccount/Views/Index"]},
-    {"label": "Listagem de cobranças (geral e avulsa)", "paths": ["Payment/Views/Index/TestB"]},
+    {"label": "Listagem de cobranças (geral e avulsa)", "paths": ["Payment/Views/Index/PaymentIndexPage.xaml"]},
     {"label": "Listagem de cobranças: parcelamento", "paths": ["Installment/Views/Index"]},
     {"label": "Listagem de cobranças: assinatura", "paths": ["Subscription/Views/Index"]},
     {"label": "Antecipação (jornada unificada)", "paths": ["Anticipation/Views/Index/TestB", "Anticipation/Views/MethodSelection", "Anticipation/Views/Request/ChargeSelection", "Anticipation/Views/Request/DocumentList", "Anticipation/Views/Request/ValueInput", "Anticipation/Views/Settings"]},
@@ -117,7 +119,7 @@
      "note": "A/B \"Onboarding externo em Atlas APP\": conta como migrado no código, não como entregue para 100% dos usuários. A versão antiga (TestA) está fora da conta."},
     {"label": "Cartão: Index Atlas", "paths": ["AsaasCard/Atlas/Index"]},
     {"label": "Cartão: nova jornada de solicitação (A/B)", "paths": ["AsaasCard/Atlas/Request"],
-     "note": "A/B \"Nova Jornada de Solicitacao de Cartao\": conta como migrada no código. A tela antiga (AsaasCardMastercardRequestPage) segue contada como legado porque ainda é aberta pela lista Atlas e pelo bottom sheet de novo cartão."}
+     "note": "A/B \"Nova Jornada de Solicitacao de Cartao\": conta como migrada no código. A tela antiga (AsaasCardMastercardRequestPage) também conta como migrada, por informação da Produto (teste A/B), embora ainda seja aberta pela lista Atlas e pelo bottom sheet de novo cartão."}
   ],
 
   "hackathon_migrated": [],

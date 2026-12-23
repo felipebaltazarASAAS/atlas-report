@@ -23,6 +23,7 @@
 | `AdamE.Firebase.iOS.*` (Analytics, CloudMessaging, Core, Crashlytics, Installations) | `Asaas.Firebase` | — | ✅ |
 | `Asaas.Analytics` (Segment) | `Asaas.Segment` | ✅ | ✅ |
 | `Asaas.Facebook.Maui` | `Asaas.Framework` | ✅ | ✅ |
+| `Asaas.RecaptchaEnterprise.Maui` | `Asaas.RecaptchaEnterprise` | ✅ | ✅ |
 | `UXCamDotNet` | `Asaas.UXCam`, `AsaasMobile` | ✅ | ✅ |
 | `Serilog.Sinks.Datadog.Logs` | `Asaas.Framework` | ✅ | ✅ |
 | `Asaas.Zendesk.Android.Maui` / `Asaas.Zendesk.iOS.Maui` / `Square.Retrofit2.ConverterGson` | `Asaas.Zendesk` | ✅ | ✅ |
@@ -240,6 +241,17 @@ Atualizar só uma plataforma exige testar só aquela; atualizar as duas exige te
 - [ ] Cores e tokens em tema claro e escuro
 - [ ] Ilustrações e ícones renderizam, sem ausentes
 - [ ] Rodar o relatório de adoção do Atlas, se a versão mudou de major/minor
+
+## 15. reCAPTCHA Enterprise (`Asaas.RecaptchaEnterprise.Maui`)
+
+<!-- packages: Asaas.RecaptchaEnterprise.* -->
+
+- [ ] Login completo (e-mail e senha) em Android e iOS gera o token e o backend o aceita (`valid=true`, action `checkCell`)
+- [ ] Sem rede ou em modo avião: o login segue sem token e o app não quebra
+- [ ] Rede lenta: o login não espera mais que o timeout (10 s) pelo token
+- [ ] Sem chave do reCAPTCHA nos segredos: o login segue sem token, sem exceção
+- [ ] Release em aparelho físico: o link nativo do SDK só é exercitado fora do Debug
+- [ ] Android: `Xamarin.Google.Android.Recaptcha` continua fixado em `[18.8.0]` (a partir da 18.9.0 o minSdk passa a ser 24)
 
 ---
 
