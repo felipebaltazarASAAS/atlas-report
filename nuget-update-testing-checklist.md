@@ -247,6 +247,7 @@ Atualizar só uma plataforma exige testar só aquela; atualizar as duas exige te
 <!-- packages: Asaas.RecaptchaEnterprise.* -->
 
 - [ ] Login completo (e-mail e senha) em Android e iOS gera o token e o backend o aceita (`valid=true`, action `checkCell`)
+- [ ] Cadastro em Android e iOS envia o token na checagem do e-mail (action `validateEmailInUse`) e na criação da conta (action `saveCustomer`)
 - [ ] Sem rede ou em modo avião: o login segue sem token e o app não quebra
 - [ ] Rede lenta: o login não espera mais que o timeout (10 s) pelo token
 - [ ] Sem chave do reCAPTCHA nos segredos: o login segue sem token, sem exceção
